@@ -1,0 +1,62 @@
+# Library Management System
+
+A simple Library Management System built using ASP.NET Core Web API and React.
+
+## Features
+
+- User Registration
+- User Login with JWT Authentication
+- View all books
+- Add a new book
+- Update book information
+- Delete books
+- Upload and store book images
+
+## Technologies Used
+
+### Backend
+- ASP.NET Core Web API
+- Entity Framework Core
+- SQL Server
+- JWT Authentication
+
+### Frontend
+- React
+- Axios
+- React Router
+
+## Project Structure
+
+```
+Library-Management-System
+│
+├── Bibliotek          # ASP.NET Core Web API
+└── bibliotek-react    # React Application
+```
+
+## How to Run
+
+### Backend
+
+1. Open the `Bibliotek` project in Visual Studio.
+2. Update the database connection string if needed.
+3. Run the project.
+
+### Frontend
+
+1. Open the `bibliotek-react` folder.
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+3. Start the application:
+
+```bash
+npm run dev
+```
+
+## Author
+
+Developed by Khadouj Ghabshah

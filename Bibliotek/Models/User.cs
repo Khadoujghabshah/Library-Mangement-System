@@ -1,0 +1,19 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace Bibliotek.Models
+{
+    public class User
+    {
+        public int Id { get; set; }
+        public string FirstName { get; set; }
+        public string LastName { get; set; }
+        public string UserName { get; set; }
+        public string PassWord { get; set; }
+        [EmailAddress]
+        public string Email { get; set; }
+        public bool IsEmailVerified { get; set; } = false;
+        public string Phone { get; set; }
+        public string Role { get; set; } = "User";
+       
+    }
+}
